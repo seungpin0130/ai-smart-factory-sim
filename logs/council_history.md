@@ -3,6 +3,18 @@
 최근 120회. 전체 JSON 원장은 `logs/cycles/`에 보존됩니다.
 
 
+## Cycle 13 · hold · 2026-11-29T09:55:49+00:00
+
+상태 NORMAL / 챔버 45.3°C / EDS 98.2% / 청정도 14 / 펠리클 58.1% / 재고 120매
+
+
+실제 적용: `{'euv_throughput': 75, 'chiller_power': 60, 'auto_foup_order': True, 'schedule_pm': False}`
+
+사유: 정상 안정 구간: API 호출 없이 직전 제어 유지 및 SOP 점검
+
+SOP 보정: 다음 사이클 재고 부족 예방 발주
+
+
 ## Cycle 12 · mock · 2026-11-29T01:53:42+00:00
 
 상태 NORMAL / 챔버 40.0°C / EDS 98.2% / 청정도 13 / 펠리클 61.6% / 재고 174매

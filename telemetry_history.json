@@ -219,5 +219,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
+  },
+  {
+    "cycle": 14,
+    "timestamp": "2026-11-29T18:35:18+00:00",
+    "chamber_temp": 49.8,
+    "wafer_output": 47,
+    "total_wafer_output": 652,
+    "eds_yield": 98.2,
+    "foup_wafer_stock": 266,
+    "hbm_wip_buffer": 22,
+    "cleanroom_class": 15,
+    "pellicle_health": 54.6,
+    "power_kwh": 884.2,
+    "unit_cost_index": 146.1,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "OHT 가상 배치 200매 입고 완료"
   }
 ]

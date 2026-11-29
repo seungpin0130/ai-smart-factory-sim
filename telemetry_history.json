@@ -185,5 +185,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "돌발: MR-MUF 흄 유입"
+  },
+  {
+    "cycle": 12,
+    "timestamp": "2026-11-29T01:53:42+00:00",
+    "chamber_temp": 40.0,
+    "wafer_output": 47,
+    "total_wafer_output": 558,
+    "eds_yield": 98.2,
+    "foup_wafer_stock": 174,
+    "hbm_wip_buffer": 10,
+    "cleanroom_class": 13,
+    "pellicle_health": 61.6,
+    "power_kwh": 882.7,
+    "unit_cost_index": 146.0,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
   }
 ]

@@ -1,17 +1,17 @@
 {
-  "cycle": 16,
-  "timestamp": "2026-11-30T10:20:28+00:00",
-  "chamber_temp": 57.1,
+  "cycle": 17,
+  "timestamp": "2026-11-30T23:34:04+00:00",
+  "chamber_temp": 60.0,
   "wafer_output": 47,
-  "total_wafer_output": 746,
-  "eds_yield": 98.01,
-  "foup_wafer_stock": 158,
-  "hbm_wip_buffer": 34,
+  "total_wafer_output": 793,
+  "eds_yield": 97.03,
+  "foup_wafer_stock": 304,
+  "hbm_wip_buffer": 40,
   "cleanroom_class": 15,
-  "pellicle_health": 47.6,
-  "power_kwh": 884.2,
-  "unit_cost_index": 146.1,
+  "pellicle_health": 44.1,
+  "power_kwh": 882.35,
+  "unit_cost_index": 145.9,
   "ramp_up_remaining": 0,
   "status": "NORMAL",
-  "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
+  "last_event": "OHT 가상 배치 200매 입고 완료"
 }

@@ -287,5 +287,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "OHT 가상 배치 200매 입고 완료"
+  },
+  {
+    "cycle": 18,
+    "timestamp": "2026-12-01T14:45:03+00:00",
+    "chamber_temp": 70.8,
+    "wafer_output": 45,
+    "total_wafer_output": 838,
+    "eds_yield": 92.84,
+    "foup_wafer_stock": 250,
+    "hbm_wip_buffer": 46,
+    "cleanroom_class": 15,
+    "pellicle_health": 39.0,
+    "power_kwh": 882.35,
+    "unit_cost_index": 152.4,
+    "ramp_up_remaining": 0,
+    "status": "CRITICAL",
+    "last_event": "돌발: 식각 챔버 칠러 유량 저하"
   }
 ]

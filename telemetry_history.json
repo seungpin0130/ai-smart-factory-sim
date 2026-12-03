@@ -321,5 +321,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "안전 인터록: 전공정 정지, 후공정 WIP 처리와 냉각 유지"
+  },
+  {
+    "cycle": 20,
+    "timestamp": "2026-12-03T15:44:21+00:00",
+    "chamber_temp": 22.0,
+    "wafer_output": 0,
+    "total_wafer_output": 883,
+    "eds_yield": 97.32,
+    "foup_wafer_stock": 250,
+    "hbm_wip_buffer": 0,
+    "cleanroom_class": 3,
+    "pellicle_health": 39.0,
+    "power_kwh": 722.2,
+    "unit_cost_index": 200.0,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
   }
 ]

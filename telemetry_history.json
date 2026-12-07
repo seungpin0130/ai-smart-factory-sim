@@ -491,5 +491,22 @@
     "ramp_up_remaining": 1,
     "status": "NORMAL",
     "last_event": "램프업 60%, 잔여 1사이클"
+  },
+  {
+    "cycle": 30,
+    "timestamp": "2026-12-07T04:02:47+00:00",
+    "chamber_temp": 30.3,
+    "wafer_output": 41,
+    "total_wafer_output": 1242,
+    "eds_yield": 96.4,
+    "foup_wafer_stock": 275,
+    "hbm_wip_buffer": 0,
+    "cleanroom_class": 11,
+    "pellicle_health": 94.5,
+    "power_kwh": 814.5,
+    "unit_cost_index": 158.2,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "램프업 80%, 잔여 0사이클"
   }
 ]

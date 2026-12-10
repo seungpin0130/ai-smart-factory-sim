@@ -593,5 +593,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
+  },
+  {
+    "cycle": 36,
+    "timestamp": "2026-12-10T05:53:41+00:00",
+    "chamber_temp": 32.3,
+    "wafer_output": 41,
+    "total_wafer_output": 1515,
+    "eds_yield": 98.2,
+    "foup_wafer_stock": 193,
+    "hbm_wip_buffer": 0,
+    "cleanroom_class": 10,
+    "pellicle_health": 75.3,
+    "power_kwh": 882.7,
+    "unit_cost_index": 167.3,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
   }
 ]

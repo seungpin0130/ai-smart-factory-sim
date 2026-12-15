@@ -3,6 +3,66 @@
 최근 120회. 전체 JSON 원장은 `logs/cycles/`에 보존됩니다.
 
 
+## Cycle 44 · mock · 2026-12-15T12:56:47+00:00
+
+상태 WARNING / 챔버 64.1°C / EDS 95.84% / 청정도 14 / 펠리클 47.2% / 재고 185매
+
+
+### ChatGPT (모의)
+
+```json
+{
+  "new_config": {
+    "euv_throughput": 75,
+    "chiller_power": 60,
+    "auto_foup_order": false,
+    "schedule_pm": false
+  },
+  "action_reason": "[MOCK] 웨이퍼 후공정 최대48매/사이클·수율 94% 목표의 규칙 기반 제안",
+  "create_issue_alert": false
+}
+```
+
+
+### Gemini (모의)
+
+```json
+{
+  "recommended_config": {
+    "euv_throughput": 50,
+    "chiller_power": 85,
+    "auto_foup_order": false,
+    "schedule_pm": false
+  },
+  "risk_analysis": "[MOCK] 챔버 온도·EDS 수율·청정도·수명·예상 잔고에 SOP 적용",
+  "approves_proposal": false
+}
+```
+
+
+### ChatGPT 의장 (모의)
+
+```json
+{
+  "new_config": {
+    "euv_throughput": 50,
+    "chiller_power": 85,
+    "auto_foup_order": false,
+    "schedule_pm": false
+  },
+  "action_reason": "[MOCK] 규칙 기반 제어 확정 (실제 AI 호출 없음)",
+  "create_issue_alert": false
+}
+```
+
+
+실제 적용: `{'euv_throughput': 50, 'chiller_power': 85, 'auto_foup_order': False, 'schedule_pm': False}`
+
+사유: [MOCK] 규칙 기반 제어 확정 (실제 AI 호출 없음)
+
+SOP 보정: 없음
+
+
 ## Cycle 43 · hold · 2026-12-14T16:09:00+00:00
 
 상태 NORMAL / 챔버 61.9°C / EDS 96.84% / 청정도 13 / 펠리클 51.3% / 재고 239매

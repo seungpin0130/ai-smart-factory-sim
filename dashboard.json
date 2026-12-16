@@ -1,20 +1,20 @@
 {
   "state": {
-    "cycle": 46,
-    "timestamp": "2026-12-16T17:28:59+00:00",
-    "chamber_temp": 74.4,
+    "cycle": 47,
+    "timestamp": "2026-12-16T23:32:14+00:00",
+    "chamber_temp": 44.1,
     "wafer_output": 0,
     "total_wafer_output": 1935,
-    "eds_yield": 91.6,
+    "eds_yield": 97.34,
     "foup_wafer_stock": 301,
     "hbm_wip_buffer": 60,
-    "cleanroom_class": 13,
+    "cleanroom_class": 6,
     "pellicle_health": 39.2,
-    "power_kwh": 884.2,
+    "power_kwh": 720.35,
     "unit_cost_index": 200.0,
     "ramp_up_remaining": 0,
-    "status": "CRITICAL",
-    "last_event": "OHT 가상 배치 200매 입고 완료 / 돌발: 식각 챔버 칠러 유량 저하"
+    "status": "NORMAL",
+    "last_event": "안전 인터록: 전공정 정지, 후공정 WIP 처리와 냉각 유지"
   },
   "config": {
     "euv_throughput": 0,
@@ -4248,6 +4248,68 @@
         "ETCH_feed_rate": 1.0,
         "ETCH_action": "KEEP_RUNNING",
         "HBM_TSV_action": "CONTINUE_MAINTENANCE",
+        "target_temp": 64.0,
+        "euv_throughput": 0,
+        "chiller_power": 100,
+        "auto_foup_order": false,
+        "schedule_pm": false
+      }
+    },
+    {
+      "cycle": 47,
+      "timestamp": "2026-12-16T23:32:14+00:00",
+      "mode": "hold",
+      "committee_convened": false,
+      "chair": null,
+      "requested_mode": "mock",
+      "error_type": null,
+      "state": {
+        "cycle": 47,
+        "timestamp": "2026-12-16T23:32:14+00:00",
+        "chamber_temp": 44.1,
+        "wafer_output": 0,
+        "total_wafer_output": 1935,
+        "eds_yield": 97.34,
+        "foup_wafer_stock": 301,
+        "hbm_wip_buffer": 60,
+        "cleanroom_class": 6,
+        "pellicle_health": 39.2,
+        "power_kwh": 720.35,
+        "unit_cost_index": 200.0,
+        "ramp_up_remaining": 0,
+        "status": "NORMAL",
+        "last_event": "안전 인터록: 전공정 정지, 후공정 WIP 처리와 냉각 유지"
+      },
+      "previous_config": {
+        "euv_throughput": 0,
+        "chiller_power": 100,
+        "auto_foup_order": false,
+        "schedule_pm": false
+      },
+      "proposed_config": {
+        "euv_throughput": 0,
+        "chiller_power": 100,
+        "auto_foup_order": false,
+        "schedule_pm": false
+      },
+      "applied_config": {
+        "euv_throughput": 0,
+        "chiller_power": 100,
+        "auto_foup_order": false,
+        "schedule_pm": false
+      },
+      "action_reason": "정상 안정 구간: API 호출 없이 직전 제어 유지 및 SOP 점검",
+      "overrides": [],
+      "create_issue_alert": false,
+      "transcript": [],
+      "trigger_reason": null,
+      "debate_transcript": [],
+      "final_action": {
+        "PHOTO_EUV_feed_rate": 1.2,
+        "PHOTO_EUV_action": "KEEP_RUNNING",
+        "ETCH_feed_rate": 1.0,
+        "ETCH_action": "KEEP_RUNNING",
+        "HBM_TSV_action": "KEEP_RUNNING",
         "target_temp": 64.0,
         "euv_throughput": 0,
         "chiller_power": 100,

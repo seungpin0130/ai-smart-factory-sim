@@ -2,5 +2,5 @@
   "euv_throughput": 75,
   "chiller_power": 60,
   "auto_foup_order": false,
-  "schedule_pm": false
+  "schedule_pm": true
 }

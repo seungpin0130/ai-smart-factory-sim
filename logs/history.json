@@ -5426,5 +5426,67 @@
       "auto_foup_order": false,
       "schedule_pm": false
     }
+  },
+  {
+    "cycle": 59,
+    "timestamp": "2026-12-19T13:53:30+00:00",
+    "mode": "hold",
+    "committee_convened": false,
+    "chair": null,
+    "requested_mode": "mock",
+    "error_type": null,
+    "state": {
+      "cycle": 59,
+      "timestamp": "2026-12-19T13:53:30+00:00",
+      "chamber_temp": 31.1,
+      "wafer_output": 30,
+      "total_wafer_output": 2423,
+      "eds_yield": 94.16,
+      "foup_wafer_stock": 255,
+      "hbm_wip_buffer": 0,
+      "cleanroom_class": 8,
+      "pellicle_health": 87.9,
+      "power_kwh": 556.4,
+      "unit_cost_index": 169.3,
+      "ramp_up_remaining": 0,
+      "status": "NORMAL",
+      "last_event": "돌발: EUV 광원 출력 변동"
+    },
+    "previous_config": {
+      "euv_throughput": 75,
+      "chiller_power": 60,
+      "auto_foup_order": false,
+      "schedule_pm": false
+    },
+    "proposed_config": {
+      "euv_throughput": 75,
+      "chiller_power": 60,
+      "auto_foup_order": false,
+      "schedule_pm": false
+    },
+    "applied_config": {
+      "euv_throughput": 75,
+      "chiller_power": 60,
+      "auto_foup_order": false,
+      "schedule_pm": false
+    },
+    "action_reason": "정상 안정 구간: API 호출 없이 직전 제어 유지 및 SOP 점검",
+    "overrides": [],
+    "create_issue_alert": false,
+    "transcript": [],
+    "trigger_reason": null,
+    "debate_transcript": [],
+    "final_action": {
+      "PHOTO_EUV_feed_rate": 1.2,
+      "PHOTO_EUV_action": "CONTINUE_MAINTENANCE",
+      "ETCH_feed_rate": 1.2,
+      "ETCH_action": "KEEP_RUNNING",
+      "HBM_TSV_action": "KEEP_RUNNING",
+      "target_temp": 64.0,
+      "euv_throughput": 75,
+      "chiller_power": 60,
+      "auto_foup_order": false,
+      "schedule_pm": false
+    }
   }
 ]

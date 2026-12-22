@@ -1222,5 +1222,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "OHT 가상 배치 200매 입고 완료 / 돌발: 식각 챔버 칠러 유량 저하"
+  },
+  {
+    "cycle": 73,
+    "timestamp": "2026-12-22T17:25:30+00:00",
+    "chamber_temp": 58.7,
+    "wafer_output": 47,
+    "total_wafer_output": 2999,
+    "eds_yield": 97.65,
+    "foup_wafer_stock": 255,
+    "hbm_wip_buffer": 6,
+    "cleanroom_class": 11,
+    "pellicle_health": 46.2,
+    "power_kwh": 884.2,
+    "unit_cost_index": 146.1,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "돌발: 식각 챔버 칠러 유량 저하"
   }
 ]

@@ -1285,5 +1285,18 @@
     "debate_transcript": "[]",
     "final_action": "{\n  \"PHOTO_EUV_feed_rate\": 1.0,\n  \"PHOTO_EUV_action\": \"KEEP_RUNNING\",\n  \"ETCH_feed_rate\": 1.0,\n  \"ETCH_action\": \"KEEP_RUNNING\",\n  \"HBM_TSV_action\": \"KEEP_RUNNING\",\n  \"target_temp\": 64.0,\n  \"euv_throughput\": 75,\n  \"chiller_power\": 60,\n  \"auto_foup_order\": false,\n  \"schedule_pm\": false\n}",
     "oht_metrics": "{\"total_vehicles\": 48, \"active_vehicles\": 20, \"utilization\": 0.417, \"oht_power_kw\": 37.0, \"routes\": {\"PHOTO_EUV_TO_ETCH\": {\"active_carriers\": 10, \"congestion_ratio\": 0.476, \"transfer_time_sec\": 69.6, \"oht_power_kw\": 18.5, \"status\": \"SMOOTH\"}, \"ETCH_TO_HBM_TSV\": {\"active_carriers\": 10, \"congestion_ratio\": 0.476, \"transfer_time_sec\": 85.4, \"oht_power_kw\": 18.5, \"status\": \"SMOOTH\"}}, \"alerts\": []}"
+  },
+  {
+    "tick_id": 101,
+    "timestamp": "2026-12-29T18:34:21+00:00",
+    "eds_yield": 97.64,
+    "power_kw": 1666.0,
+    "unit_cost": 3.08,
+    "wip_buffers": "{\"PHOTO_EUV\": 0, \"ETCH\": 36, \"HBM_TSV\": 52}",
+    "equipment_states": "{\"PHOTO_EUV\": {\"status\": \"RUNNING\", \"rul\": 39.25, \"chamber_temp\": 33.9, \"load_ratio\": 0.75, \"feed_rate\": 1.0, \"maint_remain\": 0, \"maint_type\": null}, \"ETCH\": {\"status\": \"RUNNING\", \"rul\": 32.56, \"chamber_temp\": 44.7, \"load_ratio\": 0.8, \"feed_rate\": 1.0, \"maint_remain\": 0, \"maint_type\": null}, \"HBM_TSV\": {\"status\": \"RUNNING\", \"rul\": 88.0, \"chamber_temp\": 56.6, \"load_ratio\": 1.0, \"feed_rate\": 1.0, \"maint_remain\": 0, \"maint_type\": null}}",
+    "trigger_reason": null,
+    "debate_transcript": "[]",
+    "final_action": "{\n  \"PHOTO_EUV_feed_rate\": 1.0,\n  \"PHOTO_EUV_action\": \"KEEP_RUNNING\",\n  \"ETCH_feed_rate\": 1.0,\n  \"ETCH_action\": \"KEEP_RUNNING\",\n  \"HBM_TSV_action\": \"KEEP_RUNNING\",\n  \"target_temp\": 64.0,\n  \"euv_throughput\": 75,\n  \"chiller_power\": 60,\n  \"auto_foup_order\": false,\n  \"schedule_pm\": false\n}",
+    "oht_metrics": "{\"total_vehicles\": 48, \"active_vehicles\": 20, \"utilization\": 0.417, \"oht_power_kw\": 37.0, \"routes\": {\"PHOTO_EUV_TO_ETCH\": {\"active_carriers\": 10, \"congestion_ratio\": 0.476, \"transfer_time_sec\": 69.6, \"oht_power_kw\": 18.5, \"status\": \"SMOOTH\"}, \"ETCH_TO_HBM_TSV\": {\"active_carriers\": 10, \"congestion_ratio\": 0.476, \"transfer_time_sec\": 85.4, \"oht_power_kw\": 18.5, \"status\": \"SMOOTH\"}}, \"alerts\": []}"
   }
 ]

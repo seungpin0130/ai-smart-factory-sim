@@ -1,27 +1,27 @@
 {
-  "cycle": 109,
-  "timestamp": "2026-12-31T22:47:16+00:00",
-  "mode": "hold",
-  "committee_convened": false,
-  "chair": null,
+  "cycle": 110,
+  "timestamp": "2027-01-01T03:33:56+00:00",
+  "mode": "mock",
+  "committee_convened": true,
+  "chair": "ChatGPT",
   "requested_mode": "mock",
   "error_type": null,
   "state": {
-    "cycle": 109,
-    "timestamp": "2026-12-31T22:47:16+00:00",
-    "chamber_temp": 42.2,
-    "wafer_output": 0,
-    "total_wafer_output": 4422,
-    "eds_yield": 95.86,
-    "foup_wafer_stock": 318,
-    "hbm_wip_buffer": 52,
-    "cleanroom_class": 8,
-    "pellicle_health": 100.0,
-    "power_kwh": 290.35,
-    "unit_cost_index": 115.0,
-    "ramp_up_remaining": 2,
-    "status": "NORMAL",
-    "last_event": "OHT 가상 배치 200매 입고 완료 / 계획 예방 정비(PM): 펠리클·라이너 교체 및 퍼지, 이후 2사이클 램프업"
+    "cycle": 110,
+    "timestamp": "2027-01-01T03:33:56+00:00",
+    "chamber_temp": 40.0,
+    "wafer_output": 44,
+    "total_wafer_output": 4466,
+    "eds_yield": 90.74,
+    "foup_wafer_stock": 286,
+    "hbm_wip_buffer": 40,
+    "cleanroom_class": 9,
+    "pellicle_health": 97.3,
+    "power_kwh": 755.65,
+    "unit_cost_index": 140.2,
+    "ramp_up_remaining": 1,
+    "status": "WARNING",
+    "last_event": "돌발: EUV 광원 출력 변동 / 램프업 60%, 잔여 1사이클"
   },
   "previous_config": {
     "euv_throughput": 75,
@@ -30,23 +30,79 @@
     "schedule_pm": false
   },
   "proposed_config": {
-    "euv_throughput": 75,
-    "chiller_power": 60,
+    "euv_throughput": 50,
+    "chiller_power": 85,
     "auto_foup_order": false,
     "schedule_pm": false
   },
   "applied_config": {
-    "euv_throughput": 75,
-    "chiller_power": 60,
+    "euv_throughput": 50,
+    "chiller_power": 85,
     "auto_foup_order": false,
     "schedule_pm": false
   },
-  "action_reason": "정상 안정 구간: API 호출 없이 직전 제어 유지 및 SOP 점검",
+  "action_reason": "[MOCK] 규칙 기반 제어 확정 (실제 AI 호출 없음)",
   "overrides": [],
   "create_issue_alert": false,
-  "transcript": [],
-  "trigger_reason": null,
-  "debate_transcript": [],
+  "transcript": [
+    {
+      "role": "ChatGPT (모의)",
+      "payload": {
+        "new_config": {
+          "euv_throughput": 75,
+          "chiller_power": 60,
+          "auto_foup_order": false,
+          "schedule_pm": false
+        },
+        "action_reason": "[MOCK] 웨이퍼 후공정 최대48매/사이클·수율 94% 목표의 규칙 기반 제안",
+        "create_issue_alert": false
+      }
+    },
+    {
+      "role": "Gemini (모의)",
+      "payload": {
+        "recommended_config": {
+          "euv_throughput": 50,
+          "chiller_power": 85,
+          "auto_foup_order": false,
+          "schedule_pm": false
+        },
+        "risk_analysis": "[MOCK] 챔버 온도·EDS 수율·청정도·수명·예상 잔고에 SOP 적용",
+        "approves_proposal": false
+      }
+    },
+    {
+      "role": "ChatGPT 의장 (모의)",
+      "payload": {
+        "new_config": {
+          "euv_throughput": 50,
+          "chiller_power": 85,
+          "auto_foup_order": false,
+          "schedule_pm": false
+        },
+        "action_reason": "[MOCK] 규칙 기반 제어 확정 (실제 AI 호출 없음)",
+        "create_issue_alert": false
+      }
+    }
+  ],
+  "trigger_reason": "FAB_WARNING",
+  "debate_transcript": [
+    {
+      "speaker": "ChatGPT (모의)",
+      "turn": 1,
+      "text": "[MOCK] 웨이퍼 후공정 최대48매/사이클·수율 94% 목표의 규칙 기반 제안"
+    },
+    {
+      "speaker": "Gemini (모의)",
+      "turn": 2,
+      "text": "[MOCK] 챔버 온도·EDS 수율·청정도·수명·예상 잔고에 SOP 적용"
+    },
+    {
+      "speaker": "ChatGPT 의장 (모의)",
+      "turn": 3,
+      "text": "[MOCK] 규칙 기반 제어 확정 (실제 AI 호출 없음)"
+    }
+  ],
   "final_action": {
     "PHOTO_EUV_feed_rate": 1.2,
     "PHOTO_EUV_action": "KEEP_RUNNING",
@@ -54,8 +110,8 @@
     "ETCH_action": "KEEP_RUNNING",
     "HBM_TSV_action": "KEEP_RUNNING",
     "target_temp": 64.0,
-    "euv_throughput": 75,
-    "chiller_power": 60,
+    "euv_throughput": 50,
+    "chiller_power": 85,
     "auto_foup_order": false,
     "schedule_pm": false
   }

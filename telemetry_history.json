@@ -1,22 +1,5 @@
 [
   {
-    "cycle": 12,
-    "timestamp": "2026-11-29T01:53:42+00:00",
-    "chamber_temp": 40.0,
-    "wafer_output": 47,
-    "total_wafer_output": 558,
-    "eds_yield": 98.2,
-    "foup_wafer_stock": 174,
-    "hbm_wip_buffer": 10,
-    "cleanroom_class": 13,
-    "pellicle_health": 61.6,
-    "power_kwh": 882.7,
-    "unit_cost_index": 146.0,
-    "ramp_up_remaining": 0,
-    "status": "NORMAL",
-    "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
-  },
-  {
     "cycle": 13,
     "timestamp": "2026-11-29T09:55:49+00:00",
     "chamber_temp": 45.3,
@@ -1698,5 +1681,22 @@
     "ramp_up_remaining": 0,
     "status": "NORMAL",
     "last_event": "램프업 80%, 잔여 0사이클 / RUL_CRITICAL:ETCH(RUL=19.19%)"
+  },
+  {
+    "cycle": 112,
+    "timestamp": "2027-01-01T20:16:01+00:00",
+    "chamber_temp": 22.0,
+    "wafer_output": 16,
+    "total_wafer_output": 4528,
+    "eds_yield": 98.2,
+    "foup_wafer_stock": 208,
+    "hbm_wip_buffer": 0,
+    "cleanroom_class": 3,
+    "pellicle_health": 95.1,
+    "power_kwh": 703.05,
+    "unit_cost_index": 367.5,
+    "ramp_up_remaining": 0,
+    "status": "NORMAL",
+    "last_event": "EUV·식각 및 HBM 가상 라인 정상 가동"
   }
 ]
